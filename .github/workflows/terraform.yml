@@ -103,7 +103,7 @@ jobs:
       - name: Azure Login
         uses: azure/login@v2
         with:
-          creds: ${{ secrets.Azure_credential }}
+          creds: ${{ secrets.AZURE_CREDENTIAL }}
 
       # ------------------------------------------------------
       # Terraform Setup
